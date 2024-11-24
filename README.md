@@ -50,7 +50,7 @@ CREATE TABLE IF NOT EXISTS payroll (
 );
 
 
-#updtated sql prompt for database
+# updtated sql prompt for database
 -- Step 1: Create the database
 CREATE DATABASE IF NOT EXISTS worknest;
 USE worknest;
